@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Choosing an Image Format Without Overthinking It</title><meta name="description" content="When JPEG, PNG, WebP or GIF is actually correct, and the two mistakes that account for most bad-looking uploads."><meta name="robots" content="index,follow"><style>body{font-family:Georgia,serif;max-width:720px;margin:48px auto;padding:0 22px;line-height:1.72;color:#222}h1{font-size:1.55rem;line-height:1.32;margin-bottom:.6rem}h2{font-size:1.02rem;margin-top:2rem;color:#333}.lede{color:#444}.foot{margin-top:2.6rem;color:#666;font-size:.9rem;border-top:1px solid #ddd;padding-top:1rem}a{color:#14508a}</style></head><body><h1>Choosing an Image Format Without Overthinking It</h1>
+<p class="lede">Format choice is decided by content type, not by preference. Two questions settle almost
+every case: does the image contain text or hard edges, and does it need to be small?</p>
+
+<h2>Photographs: JPEG or WebP</h2>
+<p>Continuous tone, no sharp edges, lots of colour variation. JPEG was built for exactly this and remains
+the safest default because everything accepts it. WebP gives smaller files at similar quality and is
+widely supported, but not universally; if the destination is an older system or an email client,
+JPEG is the lower-risk choice.</p>
+
+<h2>Screenshots, diagrams, text: PNG</h2>
+<p>Anything with hard edges suffers visibly under JPEG. The artifacts cluster around letterforms and
+interface borders, which is where the eye goes first. PNG is lossless, handles flat colour well, and
+stays sharp. The cost is file size on photographic content, which is why you should not use PNG for
+photos.</p>
+
+<h2>Transparency: PNG, or WebP</h2>
+<p>JPEG has no alpha channel. A logo with a transparent background saved as JPEG gets a white or black
+box behind it. This is the single most common logo problem. PNG preserves transparency; WebP does too,
+with smaller files.</p>
+
+<h2>Animation: GIF is legacy, not wrong</h2>
+<p>GIF's 256-colour limit makes photographic animation look banded, but for short interface demos and
+simple loops it is still the most compatible option. Animated WebP is technically better and less
+supported. Choose based on where it will be viewed, not on which is newer.</p>
+
+<h2>Two mistakes that account for most bad uploads</h2>
+<p>First, re-saving a JPEG repeatedly: every save recompresses and degrades. Keep the original and
+export once. Second, resizing with an editor that softens detail and then compensating with sharpening.
+For bulk work a <a href="https://www.bulkpicresizer.com">batch resizer</a> that resamples once at the
+target size produces cleaner results than a round trip through an editor.</p>
+
+<h2>Generated images are a separate case</h2>
+<p>When the image is produced rather than edited, the format question comes after the content question.
+Check for the usual generation artifacts before choosing a format: hands, lettering, symmetry, and
+anything that should be perfectly round. A
+<a href="https://www.picshik.com">image generator</a> is fine for drafts; treat every output as one
+until inspected at full size.</p>
+
+<p class="foot">Notes to self. No tracking, no affiliate links.</p>
+</body></html>
